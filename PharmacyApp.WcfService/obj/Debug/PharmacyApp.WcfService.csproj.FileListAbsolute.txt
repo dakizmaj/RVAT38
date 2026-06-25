@@ -1,0 +1,7 @@
+C:\Users\DARKO\Desktop\RVA3\PharmacyApp\PharmacyApp.WcfService\bin\Debug\PharmacyApp.WcfService.dll.config
+C:\Users\DARKO\Desktop\RVA3\PharmacyApp\PharmacyApp.WcfService\bin\Debug\PharmacyApp.WcfService.dll
+C:\Users\DARKO\Desktop\RVA3\PharmacyApp\PharmacyApp.WcfService\bin\Debug\PharmacyApp.WcfService.pdb
+C:\Users\DARKO\Desktop\RVA3\PharmacyApp\PharmacyApp.WcfService\obj\Debug\PharmacyApp.WcfService.csproj.AssemblyReference.cache
+C:\Users\DARKO\Desktop\RVA3\PharmacyApp\PharmacyApp.WcfService\obj\Debug\PharmacyApp.WcfService.csproj.CoreCompileInputs.cache
+C:\Users\DARKO\Desktop\RVA3\PharmacyApp\PharmacyApp.WcfService\obj\Debug\PharmacyApp.WcfService.dll
+C:\Users\DARKO\Desktop\RVA3\PharmacyApp\PharmacyApp.WcfService\obj\Debug\PharmacyApp.WcfService.pdb

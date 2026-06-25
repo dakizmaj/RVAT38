@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://schemas.datacontract.org/2004/07/PharmacyApp.WcfService.Models" xmlns:ser="http://schemas.microsoft.com/2003/10/Serialization/" elementFormDefault="qualified" targetNamespace="http://schemas.datacontract.org/2004/07/PharmacyApp.WcfService.Models" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:import namespace="http://schemas.microsoft.com/2003/10/Serialization/" />
+  <xs:complexType name="ArrayOfMedication">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Medication" nillable="true" type="tns:Medication" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfMedication" nillable="true" type="tns:ArrayOfMedication" />
+  <xs:complexType name="Medication">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="ActiveIngredient" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Category" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Id" type="ser:guid" />
+      <xs:element minOccurs="0" name="Manufacturer" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Name" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RequiresPrescription" type="xs:boolean" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="Medication" nillable="true" type="tns:Medication" />
+  <xs:complexType name="ArrayOfStockRecord">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="StockRecord" nillable="true" type="tns:StockRecord" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfStockRecord" nillable="true" type="tns:ArrayOfStockRecord" />
+  <xs:complexType name="StockRecord">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Id" type="ser:guid" />
+      <xs:element minOccurs="0" name="MedicationId" type="ser:guid" />
+      <xs:element minOccurs="0" name="PricePerUnit" type="xs:double" />
+      <xs:element minOccurs="0" name="QuantityAvailable" type="xs:int" />
+      <xs:element minOccurs="0" name="RecordedAt" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="State" type="tns:StockState" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="StockRecord" nillable="true" type="tns:StockRecord" />
+  <xs:simpleType name="StockState">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Sufficient" />
+      <xs:enumeration value="Low" />
+      <xs:enumeration value="Critical" />
+      <xs:enumeration value="Expired" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:element name="StockState" nillable="true" type="tns:StockState" />
+</xs:schema>

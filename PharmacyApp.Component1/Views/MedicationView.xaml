@@ -1,0 +1,110 @@
+﻿<UserControl x:Class="PharmacyApp.Component1.Views.MedicationView"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Pretraga -->
+        <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="0,0,0,10">
+            <TextBlock Text="Pretraga:" VerticalAlignment="Center" Margin="0,0,5,0"/>
+            <TextBox Width="300" Text="{Binding SearchText, UpdateSourceTrigger=PropertyChanged}"/>
+        </StackPanel>
+
+        <!-- Forma za unos -->
+        <GroupBox Grid.Row="1" Header="Unos / Izmena leka" Margin="0,0,0,10">
+            <Grid Margin="5">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="200"/>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="200"/>
+                </Grid.ColumnDefinitions>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+
+                <TextBlock Grid.Row="0" Grid.Column="0" Text="Naziv:" Margin="5" VerticalAlignment="Center"/>
+                <TextBox Grid.Row="0" Grid.Column="1" Margin="5" x:Name="NameBox">
+                    <TextBox.Text>
+                        <Binding Path="InputName" UpdateSourceTrigger="PropertyChanged">
+                            <Binding.ValidationRules>
+                                <ExceptionValidationRule/>
+                            </Binding.ValidationRules>
+                        </Binding>
+                    </TextBox.Text>
+                    <Validation.ErrorTemplate>
+                        <ControlTemplate>
+                            <StackPanel>
+                                <AdornedElementPlaceholder/>
+                                <TextBlock Text="{Binding [0].ErrorContent}" Foreground="Red" FontSize="10"/>
+                            </StackPanel>
+                        </ControlTemplate>
+                    </Validation.ErrorTemplate>
+                </TextBox>
+
+                <TextBlock Grid.Row="0" Grid.Column="2" Text="Proizvođač:" Margin="5" VerticalAlignment="Center"/>
+                <TextBox Grid.Row="0" Grid.Column="3" Margin="5"
+                 Text="{Binding InputManufacturer, UpdateSourceTrigger=PropertyChanged}"/>
+
+                <TextBlock Grid.Row="1" Grid.Column="0" Text="Aktivna supstanca:" Margin="5" VerticalAlignment="Center"/>
+                <TextBox Grid.Row="1" Grid.Column="1" Margin="5"
+                 Text="{Binding InputActiveIngredient, UpdateSourceTrigger=PropertyChanged}"/>
+
+                <TextBlock Grid.Row="1" Grid.Column="2" Text="Kategorija:" Margin="5" VerticalAlignment="Center"/>
+                <TextBox Grid.Row="1" Grid.Column="3" Margin="5"
+                 Text="{Binding InputCategory, UpdateSourceTrigger=PropertyChanged}"/>
+
+                <TextBlock Grid.Row="2" Grid.Column="0" Text="Zahteva recept:" Margin="5" VerticalAlignment="Center"/>
+                <CheckBox Grid.Row="2" Grid.Column="1" Margin="5" VerticalAlignment="Center"
+                  IsChecked="{Binding InputRequiresPrescription}"/>
+
+                <!-- Poruka validacije -->
+                <TextBlock Grid.Row="3" Grid.Column="0" Grid.ColumnSpan="2"
+                   Text="{Binding ValidationMessage}"
+                   Foreground="Red"
+                   FontWeight="Bold"
+                   Margin="5"/>
+
+                <StackPanel Grid.Row="3" Grid.Column="2" Grid.ColumnSpan="2"
+                    Orientation="Horizontal" HorizontalAlignment="Right" Margin="5">
+                    <Button Content="Dodaj" Width="80" Margin="5,0" Command="{Binding AddCommand}"/>
+                    <Button Content="Izmeni" Width="80" Margin="5,0" Command="{Binding UpdateCommand}"/>
+                    <Button Content="Obriši" Width="80" Margin="5,0" Command="{Binding DeleteCommand}"/>
+                    <Button Content="Undo" Width="80" Margin="5,0" Command="{Binding UndoCommand}"/>
+                    <Button Content="Redo" Width="80" Margin="5,0" Command="{Binding RedoCommand}"/>
+                    <Button Content="Sačuvaj" Width="80" Margin="5,0" Command="{Binding SaveCommand}"/>
+                </StackPanel>
+            </Grid>
+        </GroupBox>
+
+        <!-- Lista lekova -->
+        <DataGrid Grid.Row="2"
+                  ItemsSource="{Binding Medications}"
+                  SelectedItem="{Binding SelectedMedication}"
+                  AutoGenerateColumns="False"
+                  IsReadOnly="True"
+                  SelectionMode="Single"
+                  Margin="0,0,0,10">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Naziv" Binding="{Binding Name}" Width="*"/>
+                <DataGridTextColumn Header="Proizvođač" Binding="{Binding Manufacturer}" Width="*"/>
+                <DataGridTextColumn Header="Aktivna supstanca" Binding="{Binding ActiveIngredient}" Width="*"/>
+                <DataGridTextColumn Header="Kategorija" Binding="{Binding Category}" Width="*"/>
+                <DataGridCheckBoxColumn Header="Recept" Binding="{Binding RequiresPrescription}" Width="80"/>
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <!-- Status bar -->
+        <StatusBar Grid.Row="3">
+            <TextBlock Text="{Binding Medications.Count, StringFormat='Ukupno lekova: {0}'}"/>
+        </StatusBar>
+    </Grid>
+</UserControl>

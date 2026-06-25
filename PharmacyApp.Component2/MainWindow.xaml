@@ -1,0 +1,97 @@
+﻿<Window x:Class="PharmacyApp.Component2.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Apoteka - Statistička obrada" Height="700" Width="900"
+        WindowStartupLocation="CenterScreen">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Konekcija -->
+        <GroupBox Grid.Row="0" Header="Konekcija na Komponentu 1" Margin="0,0,0,10">
+            <StackPanel Orientation="Horizontal" Margin="5">
+                <Button Content="Učitaj podatke" Width="120" Margin="0,0,10,0"
+                        Command="{Binding LoadDataCommand}"/>
+                <TextBlock Text="Status: " VerticalAlignment="Center"/>
+                <TextBlock Text="{Binding StatusMessage}" VerticalAlignment="Center" Foreground="DarkBlue"/>
+            </StackPanel>
+        </GroupBox>
+
+        <!-- Filteri -->
+        <GroupBox Grid.Row="1" Header="Preuzimanje zapisa" Margin="0,0,0,10">
+            <Grid Margin="5">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="200"/>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="100"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+
+                <TextBlock Grid.Column="0" Text="Lek:" VerticalAlignment="Center" Margin="0,0,5,0"/>
+                <ComboBox Grid.Column="1" Margin="0,0,10,0"
+                          ItemsSource="{Binding Medications}"
+                          SelectedItem="{Binding SelectedMedication}"
+                          DisplayMemberPath="Name"/>
+
+                <TextBlock Grid.Column="2" Text="Mesec:" VerticalAlignment="Center" Margin="0,0,5,0"/>
+                <ComboBox Grid.Column="3" Margin="0,0,10,0"
+                          ItemsSource="{Binding Months}"
+                          SelectedItem="{Binding SelectedMonth}"/>
+
+                <Button Grid.Column="4" Content="Preuzmi zapise" Width="120"
+                        Command="{Binding FetchRecordsCommand}"/>
+            </Grid>
+        </GroupBox>
+
+        <!-- Prikaz zapisa -->
+        <GroupBox Grid.Row="2" Header="Zapisi zaliha" Margin="0,0,0,10">
+            <ListBox ItemsSource="{Binding DisplayItems}"
+                     FontFamily="Courier New"
+                     FontSize="12"/>
+        </GroupBox>
+
+        <!-- Statistika -->
+        <GroupBox Grid.Row="3" Header="Statistička obrada" Margin="0,0,0,10">
+            <Grid Margin="5">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="250"/>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+
+                <TextBlock Grid.Row="0" Grid.Column="0" Text="Metoda:" 
+                           VerticalAlignment="Center" Margin="0,0,5,0"/>
+                <ComboBox Grid.Row="0" Grid.Column="1" Margin="0,0,10,0"
+                          ItemsSource="{Binding StatisticMethods}"
+                          SelectedItem="{Binding SelectedStatistic}"/>
+                <Button Grid.Row="0" Grid.Column="2" Content="Izračunaj" Width="100" Margin="0,0,10,0"
+                        Command="{Binding CalculateStatisticCommand}"/>
+                <Button Grid.Row="0" Grid.Column="3" Content="Export CSV" Width="100"
+                        Command="{Binding ExportToCsvCommand}"/>
+
+                <TextBox Grid.Row="1" Grid.Column="0" Grid.ColumnSpan="4"
+                         Text="{Binding StatisticResult}"
+                         IsReadOnly="True"
+                         Margin="0,5,0,0"
+                         MinHeight="60"
+                         TextWrapping="Wrap"/>
+            </Grid>
+        </GroupBox>
+
+        <!-- Status bar -->
+        <StatusBar Grid.Row="4">
+            <TextBlock Text="{Binding StatusMessage}"/>
+        </StatusBar>
+    </Grid>
+</Window>

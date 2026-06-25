@@ -1,0 +1,795 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\pharmacyapp.component1\\services\\dataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|solutionrelative:pharmacyapp.component1\\services\\dataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\pharmacyapp.component1\\viewmodels\\stockrecordviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|solutionrelative:pharmacyapp.component1\\viewmodels\\stockrecordviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|c:\\users\\darko\\desktop\\rva3\\pharmacyapp\\pharmacyapp.component1\\helpers\\displaytorecordconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|solutionrelative:pharmacyapp.component1\\helpers\\displaytorecordconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|c:\\users\\darko\\desktop\\rva3\\pharmacyapp\\pharmacyapp.component1\\views\\stockrecordview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|solutionrelative:pharmacyapp.component1\\views\\stockrecordview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|c:\\users\\darko\\desktop\\rva3\\pharmacyapp\\pharmacyapp.component1\\models\\stockrecorddisplay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|solutionrelative:pharmacyapp.component1\\models\\stockrecorddisplay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\pharmacyapp.component1\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|solutionrelative:pharmacyapp.component1\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\pharmacyapp.component1\\viewmodels\\medicationviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|solutionrelative:pharmacyapp.component1\\viewmodels\\medicationviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\pharmacyapp.component1\\views\\stockrecordview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|solutionrelative:pharmacyapp.component1\\views\\stockrecordview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37FBEDA2-086D-464C-8126-D87F7ADB93D9}|PharmacyApp.Component2\\PharmacyApp.Component2.csproj|c:\\users\\darko\\desktop\\rva3\\pharmacyapp\\pharmacyapp.component2\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37FBEDA2-086D-464C-8126-D87F7ADB93D9}|PharmacyApp.Component2\\PharmacyApp.Component2.csproj|solutionrelative:pharmacyapp.component2\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\pharmacyapp.component1\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|solutionrelative:pharmacyapp.component1\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|c:\\users\\darko\\desktop\\rva3\\pharmacyapp\\pharmacyapp.component1\\services\\wcfsyncservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|solutionrelative:pharmacyapp.component1\\services\\wcfsyncservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|c:\\users\\darko\\desktop\\rva3\\pharmacyapp\\pharmacyapp.component1\\interfaces\\iwcfsyncservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|solutionrelative:pharmacyapp.component1\\interfaces\\iwcfsyncservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C2304A1-A696-43E5-9F34-5A14F8932CB3}|PharmacyApp.WcfService\\PharmacyApp.WcfService.csproj|c:\\users\\darko\\desktop\\rva3\\pharmacyapp\\pharmacyapp.wcfservice\\services\\pharmacyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C2304A1-A696-43E5-9F34-5A14F8932CB3}|PharmacyApp.WcfService\\PharmacyApp.WcfService.csproj|solutionrelative:pharmacyapp.wcfservice\\services\\pharmacyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C2304A1-A696-43E5-9F34-5A14F8932CB3}|PharmacyApp.WcfService\\PharmacyApp.WcfService.csproj|c:\\users\\darko\\desktop\\rva3\\pharmacyapp\\pharmacyapp.wcfservice\\contracts\\ipharmacyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C2304A1-A696-43E5-9F34-5A14F8932CB3}|PharmacyApp.WcfService\\PharmacyApp.WcfService.csproj|solutionrelative:pharmacyapp.wcfservice\\contracts\\ipharmacyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\pharmacyapp.component1\\views\\medicationview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|solutionrelative:pharmacyapp.component1\\views\\medicationview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\pharmacyapp.component1\\models\\stockrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|solutionrelative:pharmacyapp.component1\\models\\stockrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\pharmacyapp.component1\\models\\medication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|solutionrelative:pharmacyapp.component1\\models\\medication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37FBEDA2-086D-464C-8126-D87F7ADB93D9}|PharmacyApp.Component2\\PharmacyApp.Component2.csproj|c:\\users\\darko\\desktop\\rva3\\pharmacyapp\\pharmacyapp.component2\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37FBEDA2-086D-464C-8126-D87F7ADB93D9}|PharmacyApp.Component2\\PharmacyApp.Component2.csproj|solutionrelative:pharmacyapp.component2\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37FBEDA2-086D-464C-8126-D87F7ADB93D9}|PharmacyApp.Component2\\PharmacyApp.Component2.csproj|c:\\users\\darko\\desktop\\rva3\\pharmacyapp\\pharmacyapp.component2\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{37FBEDA2-086D-464C-8126-D87F7ADB93D9}|PharmacyApp.Component2\\PharmacyApp.Component2.csproj|solutionrelative:pharmacyapp.component2\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37FBEDA2-086D-464C-8126-D87F7ADB93D9}|PharmacyApp.Component2\\PharmacyApp.Component2.csproj|c:\\users\\darko\\desktop\\rva3\\pharmacyapp\\pharmacyapp.component2\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{37FBEDA2-086D-464C-8126-D87F7ADB93D9}|PharmacyApp.Component2\\PharmacyApp.Component2.csproj|solutionrelative:pharmacyapp.component2\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37FBEDA2-086D-464C-8126-D87F7ADB93D9}|PharmacyApp.Component2\\PharmacyApp.Component2.csproj|c:\\users\\darko\\desktop\\rva3\\pharmacyapp\\pharmacyapp.component2\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37FBEDA2-086D-464C-8126-D87F7ADB93D9}|PharmacyApp.Component2\\PharmacyApp.Component2.csproj|solutionrelative:pharmacyapp.component2\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37FBEDA2-086D-464C-8126-D87F7ADB93D9}|PharmacyApp.Component2\\PharmacyApp.Component2.csproj|c:\\users\\darko\\desktop\\rva3\\pharmacyapp\\pharmacyapp.component2\\services\\pharmacyclientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37FBEDA2-086D-464C-8126-D87F7ADB93D9}|PharmacyApp.Component2\\PharmacyApp.Component2.csproj|solutionrelative:pharmacyapp.component2\\services\\pharmacyclientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37FBEDA2-086D-464C-8126-D87F7ADB93D9}|PharmacyApp.Component2\\PharmacyApp.Component2.csproj|c:\\users\\darko\\desktop\\rva3\\pharmacyapp\\pharmacyapp.component2\\services\\csvexportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37FBEDA2-086D-464C-8126-D87F7ADB93D9}|PharmacyApp.Component2\\PharmacyApp.Component2.csproj|solutionrelative:pharmacyapp.component2\\services\\csvexportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37FBEDA2-086D-464C-8126-D87F7ADB93D9}|PharmacyApp.Component2\\PharmacyApp.Component2.csproj|c:\\users\\darko\\desktop\\rva3\\pharmacyapp\\pharmacyapp.component2\\models\\stockrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37FBEDA2-086D-464C-8126-D87F7ADB93D9}|PharmacyApp.Component2\\PharmacyApp.Component2.csproj|solutionrelative:pharmacyapp.component2\\models\\stockrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37FBEDA2-086D-464C-8126-D87F7ADB93D9}|PharmacyApp.Component2\\PharmacyApp.Component2.csproj|c:\\users\\darko\\desktop\\rva3\\pharmacyapp\\pharmacyapp.component2\\models\\medication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37FBEDA2-086D-464C-8126-D87F7ADB93D9}|PharmacyApp.Component2\\PharmacyApp.Component2.csproj|solutionrelative:pharmacyapp.component2\\models\\medication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37FBEDA2-086D-464C-8126-D87F7ADB93D9}|PharmacyApp.Component2\\PharmacyApp.Component2.csproj|c:\\users\\darko\\desktop\\rva3\\pharmacyapp\\pharmacyapp.component2\\models\\stockstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37FBEDA2-086D-464C-8126-D87F7ADB93D9}|PharmacyApp.Component2\\PharmacyApp.Component2.csproj|solutionrelative:pharmacyapp.component2\\models\\stockstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37FBEDA2-086D-464C-8126-D87F7ADB93D9}|PharmacyApp.Component2\\PharmacyApp.Component2.csproj|c:\\users\\darko\\desktop\\rva3\\pharmacyapp\\pharmacyapp.component2\\helpers\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37FBEDA2-086D-464C-8126-D87F7ADB93D9}|PharmacyApp.Component2\\PharmacyApp.Component2.csproj|solutionrelative:pharmacyapp.component2\\helpers\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37FBEDA2-086D-464C-8126-D87F7ADB93D9}|PharmacyApp.Component2\\PharmacyApp.Component2.csproj|c:\\users\\darko\\desktop\\rva3\\pharmacyapp\\pharmacyapp.component2\\helpers\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37FBEDA2-086D-464C-8126-D87F7ADB93D9}|PharmacyApp.Component2\\PharmacyApp.Component2.csproj|solutionrelative:pharmacyapp.component2\\helpers\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C2304A1-A696-43E5-9F34-5A14F8932CB3}|PharmacyApp.WcfService\\PharmacyApp.WcfService.csproj|c:\\users\\darko\\desktop\\rva3\\pharmacyapp\\pharmacyapp.wcfservice\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{9C2304A1-A696-43E5-9F34-5A14F8932CB3}|PharmacyApp.WcfService\\PharmacyApp.WcfService.csproj|solutionrelative:pharmacyapp.wcfservice\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C2304A1-A696-43E5-9F34-5A14F8932CB3}|PharmacyApp.WcfService\\PharmacyApp.WcfService.csproj|c:\\users\\darko\\desktop\\rva3\\pharmacyapp\\pharmacyapp.wcfservice\\models\\stockrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C2304A1-A696-43E5-9F34-5A14F8932CB3}|PharmacyApp.WcfService\\PharmacyApp.WcfService.csproj|solutionrelative:pharmacyapp.wcfservice\\models\\stockrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C2304A1-A696-43E5-9F34-5A14F8932CB3}|PharmacyApp.WcfService\\PharmacyApp.WcfService.csproj|c:\\users\\darko\\desktop\\rva3\\pharmacyapp\\pharmacyapp.wcfservice\\models\\medication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C2304A1-A696-43E5-9F34-5A14F8932CB3}|PharmacyApp.WcfService\\PharmacyApp.WcfService.csproj|solutionrelative:pharmacyapp.wcfservice\\models\\medication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C2304A1-A696-43E5-9F34-5A14F8932CB3}|PharmacyApp.WcfService\\PharmacyApp.WcfService.csproj|c:\\users\\darko\\desktop\\rva3\\pharmacyapp\\pharmacyapp.wcfservice\\models\\stockstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C2304A1-A696-43E5-9F34-5A14F8932CB3}|PharmacyApp.WcfService\\PharmacyApp.WcfService.csproj|solutionrelative:pharmacyapp.wcfservice\\models\\stockstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|c:\\users\\darko\\desktop\\rva3\\pharmacyapp\\pharmacyapp.component1\\helpers\\counttoheightconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|solutionrelative:pharmacyapp.component1\\helpers\\counttoheightconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\pharmacyapp.component1\\viewmodels\\chartviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|solutionrelative:pharmacyapp.component1\\viewmodels\\chartviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\pharmacyapp.component1\\services\\stockstatesimulator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|solutionrelative:pharmacyapp.component1\\services\\stockstatesimulator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\obj\\Debug\\App.g.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:PharmacyApp.Component1\\obj\\Debug\\App.g.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\pharmacyapp.component1\\views\\medicationview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|solutionrelative:pharmacyapp.component1\\views\\medicationview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\pharmacyapp.component1\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|solutionrelative:pharmacyapp.component1\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\pharmacyapp.component1\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|solutionrelative:pharmacyapp.component1\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\pharmacyapp.component1\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|solutionrelative:pharmacyapp.component1\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\pharmacyapp.component1\\services\\logservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|solutionrelative:pharmacyapp.component1\\services\\logservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\pharmacyapp.component1\\interfaces\\ilogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|solutionrelative:pharmacyapp.component1\\interfaces\\ilogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\pharmacyapp.component1\\interfaces\\idataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|solutionrelative:pharmacyapp.component1\\interfaces\\idataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\pharmacyapp.component1\\helpers\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|solutionrelative:pharmacyapp.component1\\helpers\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\pharmacyapp.component1\\helpers\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|solutionrelative:pharmacyapp.component1\\helpers\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\pharmacyapp.component1\\models\\stockstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A95D0DE-80E8-41A4-B8A4-AFD095A320C7}|PharmacyApp.Component1\\PharmacyApp.Component1.csproj|solutionrelative:pharmacyapp.component1\\models\\stockstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 252,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StockRecordView.xaml",
+              "DocumentMoniker": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\Views\\StockRecordView.xaml",
+              "RelativeDocumentMoniker": "PharmacyApp.Component1\\Views\\StockRecordView.xaml",
+              "ToolTip": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\Views\\StockRecordView.xaml",
+              "RelativeToolTip": "PharmacyApp.Component1\\Views\\StockRecordView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-25T01:41:38.376Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\App.xaml.cs",
+              "RelativeDocumentMoniker": "PharmacyApp.Component1\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\App.xaml.cs",
+              "RelativeToolTip": "PharmacyApp.Component1\\App.xaml.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAwDgAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T01:42:09.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StockRecordViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\ViewModels\\StockRecordViewModel.cs",
+              "RelativeDocumentMoniker": "PharmacyApp.Component1\\ViewModels\\StockRecordViewModel.cs",
+              "ToolTip": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\ViewModels\\StockRecordViewModel.cs",
+              "RelativeToolTip": "PharmacyApp.Component1\\ViewModels\\StockRecordViewModel.cs",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAAwJgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T01:38:01.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DisplayToRecordConverter.cs",
+              "DocumentMoniker": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\Helpers\\DisplayToRecordConverter.cs",
+              "RelativeDocumentMoniker": "PharmacyApp.Component1\\Helpers\\DisplayToRecordConverter.cs",
+              "ToolTip": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\Helpers\\DisplayToRecordConverter.cs",
+              "RelativeToolTip": "PharmacyApp.Component1\\Helpers\\DisplayToRecordConverter.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAkwB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T08:46:19.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MedicationViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\ViewModels\\MedicationViewModel.cs",
+              "RelativeDocumentMoniker": "PharmacyApp.Component1\\ViewModels\\MedicationViewModel.cs",
+              "ToolTip": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\ViewModels\\MedicationViewModel.cs",
+              "RelativeToolTip": "PharmacyApp.Component1\\ViewModels\\MedicationViewModel.cs",
+              "ViewState": "AgIAAMAAAAAAAAAAAAAiwOUAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T01:37:04.648Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "PharmacyApp.Component1\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\MainWindow.xaml.cs",
+              "RelativeToolTip": "PharmacyApp.Component1\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T01:23:05.465Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DataService.cs",
+              "DocumentMoniker": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\Services\\DataService.cs",
+              "RelativeDocumentMoniker": "PharmacyApp.Component1\\Services\\DataService.cs",
+              "ToolTip": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\Services\\DataService.cs",
+              "RelativeToolTip": "PharmacyApp.Component1\\Services\\DataService.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAmwE4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T01:35:50.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StockRecordDisplay.cs",
+              "DocumentMoniker": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\Models\\StockRecordDisplay.cs",
+              "RelativeDocumentMoniker": "PharmacyApp.Component1\\Models\\StockRecordDisplay.cs",
+              "ToolTip": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\Models\\StockRecordDisplay.cs",
+              "RelativeToolTip": "PharmacyApp.Component1\\Models\\StockRecordDisplay.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T08:39:24.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StockRecordView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\Views\\StockRecordView.xaml.cs",
+              "RelativeDocumentMoniker": "PharmacyApp.Component1\\Views\\StockRecordView.xaml.cs",
+              "ToolTip": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\Views\\StockRecordView.xaml.cs",
+              "RelativeToolTip": "PharmacyApp.Component1\\Views\\StockRecordView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T01:44:22.546Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component2\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "PharmacyApp.Component2\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component2\\MainWindow.xaml.cs",
+              "RelativeToolTip": "PharmacyApp.Component2\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAwAcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T02:49:37.546Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IWcfSyncService.cs",
+              "DocumentMoniker": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\Interfaces\\IWcfSyncService.cs",
+              "RelativeDocumentMoniker": "PharmacyApp.Component1\\Interfaces\\IWcfSyncService.cs",
+              "ToolTip": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\Interfaces\\IWcfSyncService.cs",
+              "RelativeToolTip": "PharmacyApp.Component1\\Interfaces\\IWcfSyncService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T07:36:18.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "WcfSyncService.cs",
+              "DocumentMoniker": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\Services\\WcfSyncService.cs",
+              "RelativeDocumentMoniker": "PharmacyApp.Component1\\Services\\WcfSyncService.cs",
+              "ToolTip": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\Services\\WcfSyncService.cs",
+              "RelativeToolTip": "PharmacyApp.Component1\\Services\\WcfSyncService.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAswEQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T07:36:49.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Medication.cs",
+              "DocumentMoniker": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\Models\\Medication.cs",
+              "RelativeDocumentMoniker": "PharmacyApp.Component1\\Models\\Medication.cs",
+              "ToolTip": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\Models\\Medication.cs",
+              "RelativeToolTip": "PharmacyApp.Component1\\Models\\Medication.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAgwEAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T01:26:30.814Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "StockRecord.cs",
+              "DocumentMoniker": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\Models\\StockRecord.cs",
+              "RelativeDocumentMoniker": "PharmacyApp.Component1\\Models\\StockRecord.cs",
+              "ToolTip": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\Models\\StockRecord.cs",
+              "RelativeToolTip": "PharmacyApp.Component1\\Models\\StockRecord.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAgwDsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T01:26:58.23Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IPharmacyService.cs",
+              "DocumentMoniker": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.WcfService\\Contracts\\IPharmacyService.cs",
+              "RelativeDocumentMoniker": "PharmacyApp.WcfService\\Contracts\\IPharmacyService.cs",
+              "ToolTip": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.WcfService\\Contracts\\IPharmacyService.cs",
+              "RelativeToolTip": "PharmacyApp.WcfService\\Contracts\\IPharmacyService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T02:39:43.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PharmacyService.cs",
+              "DocumentMoniker": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.WcfService\\Services\\PharmacyService.cs",
+              "RelativeDocumentMoniker": "PharmacyApp.WcfService\\Services\\PharmacyService.cs",
+              "ToolTip": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.WcfService\\Services\\PharmacyService.cs",
+              "RelativeToolTip": "PharmacyApp.WcfService\\Services\\PharmacyService.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwEMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T02:40:10.475Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MedicationView.xaml",
+              "DocumentMoniker": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\Views\\MedicationView.xaml",
+              "RelativeDocumentMoniker": "PharmacyApp.Component1\\Views\\MedicationView.xaml",
+              "ToolTip": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\Views\\MedicationView.xaml",
+              "RelativeToolTip": "PharmacyApp.Component1\\Views\\MedicationView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-25T01:40:40.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "BaseViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component2\\Helpers\\BaseViewModel.cs",
+              "RelativeDocumentMoniker": "PharmacyApp.Component2\\Helpers\\BaseViewModel.cs",
+              "ToolTip": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component2\\Helpers\\BaseViewModel.cs",
+              "RelativeToolTip": "PharmacyApp.Component2\\Helpers\\BaseViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T02:58:09.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "RelayCommand.cs",
+              "DocumentMoniker": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component2\\Helpers\\RelayCommand.cs",
+              "RelativeDocumentMoniker": "PharmacyApp.Component2\\Helpers\\RelayCommand.cs",
+              "ToolTip": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component2\\Helpers\\RelayCommand.cs",
+              "RelativeToolTip": "PharmacyApp.Component2\\Helpers\\RelayCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T02:58:44.964Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "PharmacyClientService.cs",
+              "DocumentMoniker": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component2\\Services\\PharmacyClientService.cs",
+              "RelativeDocumentMoniker": "PharmacyApp.Component2\\Services\\PharmacyClientService.cs",
+              "ToolTip": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component2\\Services\\PharmacyClientService.cs",
+              "RelativeToolTip": "PharmacyApp.Component2\\Services\\PharmacyClientService.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAA2wDkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T03:01:08.811Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component2\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "PharmacyApp.Component2\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component2\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "PharmacyApp.Component2\\ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAAPMAAAAAAAAAAAAgwA8BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T03:05:22.113Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "StockStateSimulator.cs",
+              "DocumentMoniker": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\Services\\StockStateSimulator.cs",
+              "RelativeDocumentMoniker": "PharmacyApp.Component1\\Services\\StockStateSimulator.cs",
+              "ToolTip": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\Services\\StockStateSimulator.cs",
+              "RelativeToolTip": "PharmacyApp.Component1\\Services\\StockStateSimulator.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAqwDYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T02:03:35.484Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ChartViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\ViewModels\\ChartViewModel.cs",
+              "RelativeDocumentMoniker": "PharmacyApp.Component1\\ViewModels\\ChartViewModel.cs",
+              "ToolTip": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\ViewModels\\ChartViewModel.cs",
+              "RelativeToolTip": "PharmacyApp.Component1\\ViewModels\\ChartViewModel.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAuwDYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T02:04:12.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "CountToHeightConverter.cs",
+              "DocumentMoniker": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\Helpers\\CountToHeightConverter.cs",
+              "RelativeDocumentMoniker": "PharmacyApp.Component1\\Helpers\\CountToHeightConverter.cs",
+              "ToolTip": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\Helpers\\CountToHeightConverter.cs",
+              "RelativeToolTip": "PharmacyApp.Component1\\Helpers\\CountToHeightConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T02:31:38.023Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component2\\App.xaml",
+              "RelativeDocumentMoniker": "PharmacyApp.Component2\\App.xaml",
+              "ToolTip": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component2\\App.xaml",
+              "RelativeToolTip": "PharmacyApp.Component2\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-25T03:06:45.197Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component2\\App.xaml.cs",
+              "RelativeDocumentMoniker": "PharmacyApp.Component2\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component2\\App.xaml.cs",
+              "RelativeToolTip": "PharmacyApp.Component2\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T03:08:35.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "StockState.cs",
+              "DocumentMoniker": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component2\\Models\\StockState.cs",
+              "RelativeDocumentMoniker": "PharmacyApp.Component2\\Models\\StockState.cs",
+              "ToolTip": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component2\\Models\\StockState.cs",
+              "RelativeToolTip": "PharmacyApp.Component2\\Models\\StockState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T02:59:42.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Medication.cs",
+              "DocumentMoniker": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component2\\Models\\Medication.cs",
+              "RelativeDocumentMoniker": "PharmacyApp.Component2\\Models\\Medication.cs",
+              "ToolTip": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component2\\Models\\Medication.cs",
+              "RelativeToolTip": "PharmacyApp.Component2\\Models\\Medication.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T03:00:09.344Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component2\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "PharmacyApp.Component2\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component2\\MainWindow.xaml",
+              "RelativeToolTip": "PharmacyApp.Component2\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-25T02:49:37.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "StockRecord.cs",
+              "DocumentMoniker": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component2\\Models\\StockRecord.cs",
+              "RelativeDocumentMoniker": "PharmacyApp.Component2\\Models\\StockRecord.cs",
+              "ToolTip": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component2\\Models\\StockRecord.cs",
+              "RelativeToolTip": "PharmacyApp.Component2\\Models\\StockRecord.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T03:00:28.604Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CsvExportService.cs",
+              "DocumentMoniker": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component2\\Services\\CsvExportService.cs",
+              "RelativeDocumentMoniker": "PharmacyApp.Component2\\Services\\CsvExportService.cs",
+              "ToolTip": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component2\\Services\\CsvExportService.cs",
+              "RelativeToolTip": "PharmacyApp.Component2\\Services\\CsvExportService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T03:01:50.551Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "StockRecord.cs",
+              "DocumentMoniker": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.WcfService\\Models\\StockRecord.cs",
+              "RelativeDocumentMoniker": "PharmacyApp.WcfService\\Models\\StockRecord.cs",
+              "ToolTip": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.WcfService\\Models\\StockRecord.cs",
+              "RelativeToolTip": "PharmacyApp.WcfService\\Models\\StockRecord.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T02:39:05.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Medication.cs",
+              "DocumentMoniker": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.WcfService\\Models\\Medication.cs",
+              "RelativeDocumentMoniker": "PharmacyApp.WcfService\\Models\\Medication.cs",
+              "ToolTip": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.WcfService\\Models\\Medication.cs",
+              "RelativeToolTip": "PharmacyApp.WcfService\\Models\\Medication.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T02:38:36.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "StockState.cs",
+              "DocumentMoniker": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.WcfService\\Models\\StockState.cs",
+              "RelativeDocumentMoniker": "PharmacyApp.WcfService\\Models\\StockState.cs",
+              "ToolTip": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.WcfService\\Models\\StockState.cs",
+              "RelativeToolTip": "PharmacyApp.WcfService\\Models\\StockState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T02:38:06.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.WcfService\\App.config",
+              "RelativeDocumentMoniker": "PharmacyApp.WcfService\\App.config",
+              "ToolTip": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.WcfService\\App.config",
+              "RelativeToolTip": "PharmacyApp.WcfService\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-06-25T02:40:36.98Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "PharmacyApp.Component1\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "PharmacyApp.Component1\\ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T01:43:07.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "App.g.cs",
+              "DocumentMoniker": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\obj\\Debug\\App.g.cs",
+              "RelativeDocumentMoniker": "PharmacyApp.Component1\\obj\\Debug\\App.g.cs",
+              "ToolTip": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\obj\\Debug\\App.g.cs",
+              "RelativeToolTip": "PharmacyApp.Component1\\obj\\Debug\\App.g.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAADwvzEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T01:54:02.926Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "MedicationView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\Views\\MedicationView.xaml.cs",
+              "RelativeDocumentMoniker": "PharmacyApp.Component1\\Views\\MedicationView.xaml.cs",
+              "ToolTip": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\Views\\MedicationView.xaml.cs",
+              "RelativeToolTip": "PharmacyApp.Component1\\Views\\MedicationView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T01:43:59.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "PharmacyApp.Component1\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\MainWindow.xaml",
+              "RelativeToolTip": "PharmacyApp.Component1\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-25T01:23:06.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\App.xaml",
+              "RelativeDocumentMoniker": "PharmacyApp.Component1\\App.xaml",
+              "ToolTip": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\App.xaml",
+              "RelativeToolTip": "PharmacyApp.Component1\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-25T01:45:47.061Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "LogService.cs",
+              "DocumentMoniker": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\Services\\LogService.cs",
+              "RelativeDocumentMoniker": "PharmacyApp.Component1\\Services\\LogService.cs",
+              "ToolTip": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\Services\\LogService.cs",
+              "RelativeToolTip": "PharmacyApp.Component1\\Services\\LogService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T01:33:43.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ILogService.cs",
+              "DocumentMoniker": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\Interfaces\\ILogService.cs",
+              "RelativeDocumentMoniker": "PharmacyApp.Component1\\Interfaces\\ILogService.cs",
+              "ToolTip": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\Interfaces\\ILogService.cs",
+              "RelativeToolTip": "PharmacyApp.Component1\\Interfaces\\ILogService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T01:33:19.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "IDataService.cs",
+              "DocumentMoniker": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\Interfaces\\IDataService.cs",
+              "RelativeDocumentMoniker": "PharmacyApp.Component1\\Interfaces\\IDataService.cs",
+              "ToolTip": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\Interfaces\\IDataService.cs",
+              "RelativeToolTip": "PharmacyApp.Component1\\Interfaces\\IDataService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T01:32:52.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "RelayCommand.cs",
+              "DocumentMoniker": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\Helpers\\RelayCommand.cs",
+              "RelativeDocumentMoniker": "PharmacyApp.Component1\\Helpers\\RelayCommand.cs",
+              "ToolTip": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\Helpers\\RelayCommand.cs",
+              "RelativeToolTip": "PharmacyApp.Component1\\Helpers\\RelayCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T01:29:53.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "BaseViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\Helpers\\BaseViewModel.cs",
+              "RelativeDocumentMoniker": "PharmacyApp.Component1\\Helpers\\BaseViewModel.cs",
+              "ToolTip": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\Helpers\\BaseViewModel.cs",
+              "RelativeToolTip": "PharmacyApp.Component1\\Helpers\\BaseViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T01:27:55.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "StockState.cs",
+              "DocumentMoniker": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\Models\\StockState.cs",
+              "RelativeDocumentMoniker": "PharmacyApp.Component1\\Models\\StockState.cs",
+              "ToolTip": "C:\\Users\\DARKO\\Desktop\\RVA3\\PharmacyApp\\PharmacyApp.Component1\\Models\\StockState.cs",
+              "RelativeToolTip": "PharmacyApp.Component1\\Models\\StockState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T01:25:49.433Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 148,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

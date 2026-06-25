@@ -1,0 +1,31 @@
+[25.06.2026 09:31:46] Podaci o lekovima sacuvani.
+[25.06.2026 09:31:48] Podaci o lekovima sacuvani.
+[25.06.2026 09:32:03] Dodat lek: dad
+[25.06.2026 09:46:02] Dodat lek: sicilin
+[25.06.2026 09:46:51] Dodat lek: dafa
+[25.06.2026 09:49:06] Dodat lek: daf
+[25.06.2026 09:49:07] Podaci sinhronizovani sa WCF servisom.
+[25.06.2026 09:56:09] Dodat lek: dada
+[25.06.2026 09:56:10] Podaci sinhronizovani sa WCF servisom.
+[25.06.2026 09:58:15] Dodat lek: dad
+[25.06.2026 09:58:15] Podaci sinhronizovani sa WCF servisom.
+[25.06.2026 10:25:37] Dodat lek: lek
+[25.06.2026 10:25:38] Podaci sinhronizovani sa WCF servisom.
+[25.06.2026 10:25:41] Podaci o lekovima sacuvani.
+[25.06.2026 10:25:41] Podaci sinhronizovani sa WCF servisom.
+[25.06.2026 10:30:13] Dodat lek: poison
+[25.06.2026 10:30:14] Podaci sinhronizovani sa WCF servisom.
+[25.06.2026 10:30:17] Podaci o lekovima sacuvani.
+[25.06.2026 10:30:17] Podaci sinhronizovani sa WCF servisom.
+[25.06.2026 10:30:49] Dodat zapis zalihe za lek ID: 19830192-24ba-4338-9cee-06e4bdf116e2
+[25.06.2026 10:30:49] Podaci sinhronizovani sa WCF servisom.
+[25.06.2026 10:31:01] Podaci o zalihama sacuvani.
+[25.06.2026 10:31:01] Podaci sinhronizovani sa WCF servisom.
+[25.06.2026 10:31:02] Podaci o zalihama sacuvani.
+[25.06.2026 10:31:02] Podaci sinhronizovani sa WCF servisom.
+[25.06.2026 10:31:02] Podaci o zalihama sacuvani.
+[25.06.2026 10:31:02] Podaci sinhronizovani sa WCF servisom.
+[25.06.2026 10:49:25] Podaci o lekovima sacuvani.
+[25.06.2026 10:49:25] Podaci sinhronizovani sa WCF servisom.
+[25.06.2026 10:49:26] Podaci o lekovima sacuvani.
+[25.06.2026 10:49:26] Podaci sinhronizovani sa WCF servisom.

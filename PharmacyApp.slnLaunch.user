@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "PharmacyApp.Component1\\PharmacyApp.Component1.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "PharmacyApp.Component2\\PharmacyApp.Component2.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

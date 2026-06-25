@@ -1,0 +1,14 @@
+C:\Users\DARKO\Desktop\RVA3\PharmacyApp\PharmacyApp.Component2\bin\Debug\PharmacyApp.Component2.exe.config
+C:\Users\DARKO\Desktop\RVA3\PharmacyApp\PharmacyApp.Component2\bin\Debug\PharmacyApp.Component2.exe
+C:\Users\DARKO\Desktop\RVA3\PharmacyApp\PharmacyApp.Component2\bin\Debug\PharmacyApp.Component2.pdb
+C:\Users\DARKO\Desktop\RVA3\PharmacyApp\PharmacyApp.Component2\obj\Debug\PharmacyApp.Component2.csproj.AssemblyReference.cache
+C:\Users\DARKO\Desktop\RVA3\PharmacyApp\PharmacyApp.Component2\obj\Debug\MainWindow.baml
+C:\Users\DARKO\Desktop\RVA3\PharmacyApp\PharmacyApp.Component2\obj\Debug\MainWindow.g.cs
+C:\Users\DARKO\Desktop\RVA3\PharmacyApp\PharmacyApp.Component2\obj\Debug\App.g.cs
+C:\Users\DARKO\Desktop\RVA3\PharmacyApp\PharmacyApp.Component2\obj\Debug\PharmacyApp.Component2_MarkupCompile.cache
+C:\Users\DARKO\Desktop\RVA3\PharmacyApp\PharmacyApp.Component2\obj\Debug\PharmacyApp.Component2.g.resources
+C:\Users\DARKO\Desktop\RVA3\PharmacyApp\PharmacyApp.Component2\obj\Debug\PharmacyApp.Component2.Properties.Resources.resources
+C:\Users\DARKO\Desktop\RVA3\PharmacyApp\PharmacyApp.Component2\obj\Debug\PharmacyApp.Component2.csproj.GenerateResource.cache
+C:\Users\DARKO\Desktop\RVA3\PharmacyApp\PharmacyApp.Component2\obj\Debug\PharmacyApp.Component2.csproj.CoreCompileInputs.cache
+C:\Users\DARKO\Desktop\RVA3\PharmacyApp\PharmacyApp.Component2\obj\Debug\PharmacyApp.Component2.exe
+C:\Users\DARKO\Desktop\RVA3\PharmacyApp\PharmacyApp.Component2\obj\Debug\PharmacyApp.Component2.pdb
